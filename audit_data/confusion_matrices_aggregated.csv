@@ -1,0 +1,7 @@
+Model,Actual,Positive,Neutral,Negative
+VADER,Positive,44,9,11
+VADER,Neutral,15,18,4
+VADER,Negative,29,30,40
+DistilBERT,Positive,36,3,25
+DistilBERT,Neutral,20,2,15
+DistilBERT,Negative,29,13,57
